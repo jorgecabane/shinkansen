@@ -1,0 +1,15 @@
+{
+  "name": "shinkansen",
+  "version": "1.0.0",
+  "description": "Proyecto Node.js con scripts en src y directorio cache",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+
